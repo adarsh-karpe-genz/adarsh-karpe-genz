@@ -1,5 +1,13 @@
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner.svg?v=15">
+  <source media="(prefers-color-scheme: light)" srcset="banner-light.svg?v=15">
+  <img alt="Adarsh Karpe banner" src="banner.svg?v=15" width="100%">
+</picture>
+
+<br/>
+
 <p align="center">
   <a href="https://claude.ai/artifact/5pYLhP4Zy2DyHLhRDv2TCB">
     <img src="assets/adarsh-karpe-banner.gif" alt="Adarsh Karpe" width="100%">
