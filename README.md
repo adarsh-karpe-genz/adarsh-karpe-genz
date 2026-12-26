@@ -1,7 +1,7 @@
 <div align="center">
 
 <p align="center">
-  <img src="./banner.gif" alt="Animated purple flames" width="100%" />
+  <img src="banner.svg?v=16" alt="Adarsh Karpe banner" width="100%" />
 </p>
 
 <br/>
