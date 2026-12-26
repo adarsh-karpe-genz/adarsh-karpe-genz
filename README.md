@@ -1,10 +1,8 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner.svg?v=15">
-  <source media="(prefers-color-scheme: light)" srcset="banner-light.svg?v=15">
-  <img alt="Adarsh Karpe banner" src="banner.svg?v=15" width="100%">
-</picture>
+<p align="center">
+  <img src="./banner.gif" alt="Animated purple flames" width="100%" />
+</p>
 
 <br/>
 
