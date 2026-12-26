@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://claude.ai/artifact/5pYLhP4Zy2DyHLhRDv2TCB">
-    <img src="assets/adarsh-karpe-banner.gif" alt="Adarsh Karpe" width="100%">
+    <img src="assets/adarsh-karpe-banner.gif?v=2" alt="Adarsh Karpe" width="100%">
   </a>
 </p>
 
